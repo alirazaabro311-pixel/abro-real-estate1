@@ -1,0 +1,14 @@
+@import "tailwindcss";
+:root{font-family:'DM Sans',sans-serif;color:#17191b;background:#f7f6f2;font-synthesis:none;text-rendering:optimizeLegibility}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;min-width:320px}button,input,select,textarea{font:inherit}::selection{background:#b99a62;color:#111}
+.font-display{font-family:'Playfair Display',Georgia,serif}.container-wide{width:min(1180px,calc(100% - 48px));margin-inline:auto}.section-pad{padding:108px 0}
+.eyebrow{color:#a48652;font-size:11px;font-weight:700;letter-spacing:.22em;text-transform:uppercase}
+.gold-button{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:#b99a62;color:#17191b;padding:15px 22px;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;transition:.3s;border:1px solid #b99a62}
+.gold-button:hover{background:#d0b47e;transform:translateY(-2px)}.outline-button{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 22px;border:1px solid rgba(255,255,255,.55);color:white;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;transition:.3s}.outline-button:hover{background:white;color:#17191b}
+.dark-outline{border:1px solid #b8b2a7;color:#17191b}.dark-outline:hover{background:#17191b;color:white}.image-cover{width:100%;height:100%;object-fit:cover}
+.nav-link{position:relative;color:inherit;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase}.nav-link:after{content:'';position:absolute;left:0;bottom:-8px;height:1px;width:0;background:#b99a62;transition:width .25s}.nav-link:hover:after{width:100%}
+.property-card{background:white;border:1px solid #ece9e2;transition:transform .35s,box-shadow .35s}.property-card:hover{transform:translateY(-7px);box-shadow:0 22px 55px #19191918}
+.input-field{width:100%;background:white;border:1px solid #dedbd3;padding:13px 14px;outline:none;color:#17191b;font-size:13px}.input-field:focus{border-color:#b99a62;box-shadow:0 0 0 3px #b99a6222}
+.wa-float{animation:float 3s ease-in-out infinite}.wa-float:before{content:'';position:absolute;inset:-5px;border:1px solid #25d366;border-radius:999px;animation:pulse 2.2s ease-out infinite}@keyframes float{50%{transform:translateY(-5px)}}@keyframes pulse{0%{transform:scale(.85);opacity:.8}100%{transform:scale(1.35);opacity:0}}
+@media(max-width:768px){.container-wide{width:min(100% - 32px,600px)}.section-pad{padding:76px 0}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
